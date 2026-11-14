@@ -11,5 +11,5 @@
 * when iterating through strings vs numbers using len when should 1 be subtracted from len value
 * file handiling
 * bitwise operation
-* research difference between '"' "" '' and how to write first one in python
+* difference between '"' "" '' and how to write first one in python
 
