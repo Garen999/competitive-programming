@@ -1,4 +1,4 @@
-with open("problems/problem-022/names.txt", "r") as file:
+with open("Project-Euler/solutions/problem-022/names.txt", "r") as file:
     names = sorted(file.read().replace('"', '').split(","))
 
 name_sum = 0
